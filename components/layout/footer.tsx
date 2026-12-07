@@ -8,6 +8,7 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
     links: [
       { label: "Overview", href: "/" },
       { label: "Agentic Commerce", href: "/#agentic-commerce" },
+      { label: "Support → Revenue", href: "/support-to-revenue" },
       { label: "Platform", href: "/platform" },
       { label: "Revenue Intelligence", href: "/revenue-intelligence" },
       { label: "Features", href: "/features" },

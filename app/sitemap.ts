@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // `/features`, and `/solutions/*` and would compete with them in search.
   const staticPages = [
     { path: "", priority: 1.0, changeFrequency: "weekly" as const },
+    { path: "support-to-revenue", priority: 0.9, changeFrequency: "monthly" as const },
     { path: "knowledgebar", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "platform", priority: 0.9, changeFrequency: "monthly" as const },
     { path: "revenue-intelligence", priority: 0.9, changeFrequency: "monthly" as const },

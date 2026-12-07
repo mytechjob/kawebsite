@@ -25,8 +25,13 @@ Knowledge Agents is a no-code platform that lets businesses build AI agents trai
 - Multilingual support, dark/light themes, custom branding and white-label options.
 - Analytics, conversation insights, human handoff with full context transfer.
 
+## Agentic Commerce (home page positioning)
+Knowledge Agents helps companies create Knowledge Agents and Agentic Commerce systems: structuring product data, policies, and expertise into a knowledge layer that personal AI assistants and shopping assistants can find, trust, and recommend, and exposing safe actions (booking, quoting, ordering, support) those assistants can complete. Revenue value comes from assistant-referred demand, higher assisted conversion, larger better-fit orders, retention through instant support, lower cost to serve, and revenue signals routed from conversations.
+- Home (Knowledge Agents & Agentic Commerce): https://www.knowledgeagents.com/
+- Support → Revenue (AI-native support platform): https://www.knowledgeagents.com/support-to-revenue
+
 ## Core pages
-- Home (AI customer support platform): https://www.knowledgeagents.com/
+- Home: https://www.knowledgeagents.com/
 - The Knowledge Suite (Bar, Bubble & Page): https://www.knowledgeagents.com/knowledgebar
 - For business & enterprise: https://www.knowledgeagents.com/business
 - Features: https://www.knowledgeagents.com/features

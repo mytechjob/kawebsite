@@ -5,16 +5,28 @@ import { LedgerCard } from "@/components/new/ledger-card";
 import { NewProductHero } from "@/components/new/product-hero";
 import { TechPartners } from "@/components/funnel/tech-partners";
 import { JsonLd, breadcrumbSchema, pageMetadata } from "@/lib/metadata";
-import { SIGNUP_URL } from "@/lib/site";
-import { ArrowRight } from "lucide-react";
+import { SCHEDULE_URL } from "@/lib/site";
+import { ArrowRight, Bot, Database, MessageSquareText, ShoppingBag, Sparkles, Workflow } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = pageMetadata({
-  title: "AI Customer Support That Gets Smarter",
-  description: "Unify chat, email, voice, help desk, and customer knowledge in one intelligent B2B support platform that resolves issues and identifies revenue opportunities.",
+  title: "Knowledge Agents & Agentic Commerce Systems",
+  description: "Create Knowledge Agents and Agentic Commerce systems that help your business win as personal AI assistants and shopping assistants reshape how customers discover, decide, and buy.",
   path: "/",
-  keywords: ["AI customer support platform", "unified customer support", "B2B customer intelligence", "account-aware AI support", "omnichannel AI support"],
+  keywords: ["agentic commerce", "AI shopping assistants", "personal AI assistants", "knowledge agents", "AI customer support platform", "agent-ready business"],
 });
+
+const COMMERCE_SYSTEM = [
+  { icon: Database, step: "01", title: "Structure what you know", description: "Turn product data, policies, expertise, and customer context into a trusted knowledge layer assistants can understand." },
+  { icon: MessageSquareText, step: "02", title: "Guide the decision", description: "Give personal AI and shopping assistants clear answers, useful comparisons, and the context needed to recommend with confidence." },
+  { icon: Workflow, step: "03", title: "Enable the next action", description: "Design the path from discovery to conversion—whether that means qualification, configuration, booking, support, or purchase." },
+];
+
+const COMMERCE_OUTCOMES = [
+  { icon: Bot, title: "Become assistant-ready", description: "Prepare your business for customers who delegate research and decisions to personal AI." },
+  { icon: ShoppingBag, title: "Win guided discovery", description: "Help shopping assistants understand who your offer is for, why it is different, and when to recommend it." },
+  { icon: Sparkles, title: "Create compounding value", description: "Use every interaction to improve your knowledge, customer experience, and future recommendations." },
+];
 
 const STEPS = [
   { idx: "STEP 01", title: "Unify every channel", description: "Email, chat, in-app, Slack Connect, and WhatsApp thread into one inbox with one set of shared automations." },
@@ -67,6 +79,64 @@ export default function NewHomePage() {
 
       <NewProductHero />
 
+      {/* AGENTIC COMMERCE */}
+      <section className="py-24" id="agentic-commerce">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
+            <div className="lg:sticky lg:top-28">
+              <span className="text-sm font-semibold uppercase tracking-wider text-primary">Agentic Commerce</span>
+              <h2 className="mt-2 text-3xl font-bold font-display md:text-5xl">The customer journey is gaining a new participant: the customer&apos;s AI.</h2>
+              <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
+                Personal assistants and shopping assistants are changing how people discover, compare, and choose. We show you how to build the knowledge and action layer that helps your business participate in that journey—and capture more of the value it creates.
+              </p>
+              <Link href={SCHEDULE_URL} className="mt-8 inline-flex">
+                <Button size="lg" className="h-12 px-8 text-base">Book Discovery Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
+              </Link>
+            </div>
+
+            <div className="overflow-hidden rounded-3xl border bg-muted/30 p-5 shadow-sm sm:p-8">
+              <div className="mb-7 flex items-center justify-between gap-4 rounded-2xl border bg-background p-4">
+                <div>
+                  <div className="text-xs font-bold uppercase tracking-[0.16em] text-primary">A new path to value</div>
+                  <div className="mt-1 font-display text-lg font-bold">Customer + AI assistant + your business</div>
+                </div>
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
+                  <Sparkles className="h-5 w-5" aria-hidden="true" />
+                </div>
+              </div>
+              <div className="space-y-4">
+                {COMMERCE_SYSTEM.map((item) => {
+                  const Icon = item.icon;
+                  return (
+                    <div key={item.title} className="group grid grid-cols-[auto_1fr] gap-4 rounded-2xl border bg-background p-5 transition-colors hover:border-primary/40">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary"><Icon className="h-5 w-5" aria-hidden="true" /></div>
+                      <div>
+                        <div className="text-xs font-mono font-semibold tracking-widest text-primary">STEP {item.step}</div>
+                        <h3 className="mt-1 font-bold">{item.title}</h3>
+                        <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{item.description}</p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-3">
+            {COMMERCE_OUTCOMES.map((item) => {
+              const Icon = item.icon;
+              return (
+                <div key={item.title} className="rounded-2xl border bg-background p-6">
+                  <Icon className="h-6 w-6 text-primary" aria-hidden="true" />
+                  <h3 className="mt-4 text-lg font-bold">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.description}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       {/* Hero */}
       <section className="relative overflow-hidden pt-16 pb-20 md:pt-24 md:pb-28">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1100px] h-[600px] bg-primary/5 rounded-full blur-3xl -z-10" />
@@ -80,8 +150,8 @@ export default function NewHomePage() {
               One AI-native platform resolves conversations with full account context — then routes the churn, upsell, and product signals inside them to the person who can act, the same day they happen.
             </p>
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-              <Link href={SIGNUP_URL}>
-                <Button size="lg" className="h-12 px-8 text-base w-full sm:w-auto">Get Started <ArrowRight className="ml-2 w-4 h-4" /></Button>
+              <Link href={SCHEDULE_URL}>
+                <Button size="lg" className="h-12 px-8 text-base w-full sm:w-auto">Book Discovery Call <ArrowRight className="ml-2 w-4 h-4" /></Button>
               </Link>
               <Link href="/revenue-intelligence#roi">
                 <Button size="lg" variant="outline" className="h-12 px-8 text-base w-full sm:w-auto">See the ROI math</Button>
@@ -173,12 +243,13 @@ export default function NewHomePage() {
       </section>
 
       <CTA
-        title="Turn support into your revenue engine."
-        subtitle="Connect your knowledge base and start resolving conversations with full account context — free to start, live in minutes."
-        primaryLabel="Get Started"
+        title="Build your advantage for the agentic economy."
+        subtitle="Let&apos;s identify where Knowledge Agents and Agentic Commerce can create the most value across discovery, buying, support, and growth."
+        primaryLabel="Book Discovery Call"
+        primaryHref={SCHEDULE_URL}
         secondaryLabel="Explore the platform"
         secondaryHref="/platform"
-        bullets={["Free 14-day trial", "No code required", "Cancel anytime"]}
+        bullets={["30-minute working session", "Map your highest-value use cases", "Leave with a practical next step"]}
       />
     </>
   );

@@ -6,7 +6,7 @@ import { Menu, X, Moon, Sun, ChevronDown } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTheme } from "next-themes";
 import { usePathname } from "next/navigation";
-import { MAIN_NAV, SIGNUP_URL, SIGNIN_URL, type NavItem } from "@/lib/site";
+import { MAIN_NAV, SIGNUP_URL, SIGNIN_URL, SCHEDULE_URL, type NavItem } from "@/lib/site";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -110,7 +110,7 @@ export function Navbar({ navContent }: { navContent?: React.ReactNode }) {
           <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3">
             <ThemeToggle />
             <Link href={SIGNIN_URL} className="hidden text-sm font-medium transition-colors hover:text-primary sm:inline">Sign in</Link>
-            <Link href={SIGNUP_URL}><Button size="sm" className="sm:h-9 sm:px-4">Get Started</Button></Link>
+            <Link href={SCHEDULE_URL}><Button size="sm" className="sm:h-9 sm:px-4">Book Discovery Call</Button></Link>
             <button type="button" className="p-2 xl:hidden" onClick={() => setIsOpen(!isOpen)} aria-label="Toggle menu" aria-expanded={isOpen}>
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>

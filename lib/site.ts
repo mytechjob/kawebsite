@@ -128,6 +128,7 @@ export type NewNavEntry = { label: string; href?: string; description?: string; 
 /** Primary navigation for the main marketing site (the `(site)` route group). */
 export const NEW_NAV: NewNavEntry[] = [
   { label: "Home", href: "/", description: "Support → Revenue" },
+  { label: "Agentic Commerce", href: "/#agentic-commerce", description: "Prepare for personal AI and shopping assistants" },
   { label: "Platform", href: "/platform", description: "Context layer, agents & copilots" },
   { label: "Revenue Intelligence", href: "/revenue-intelligence", description: "Churn, upsell & competitor signals" },
   { label: "Pricing", href: "/pricing", description: "Plans that scale with your message volume" },

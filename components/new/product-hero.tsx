@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { SIGNUP_URL } from "@/lib/site";
-import { ArrowRight, Headphones, Building2, TrendingUp } from "lucide-react";
+import { SCHEDULE_URL } from "@/lib/site";
+import { ArrowRight, Bot, Headphones, ShoppingBag } from "lucide-react";
 
 const FEATURES = [
-  { icon: Headphones, title: "Unified Support", subtitle: "Chat, email, voice, tickets, and portal" },
-  { icon: Building2, title: "Account-Aware Answers", subtitle: "Grounded in customer and company context" },
-  { icon: TrendingUp, title: "Revenue Opportunities", subtitle: "Identify risks, expansion, and upsell signals" },
+  { icon: Bot, title: "Personal AI Assistants", subtitle: "Make your expertise easy for assistants to use" },
+  { icon: ShoppingBag, title: "Shopping Assistants", subtitle: "Help AI guide customers toward the right choice" },
+  { icon: Headphones, title: "Customer Agents", subtitle: "Resolve questions and take action across channels" },
 ];
 
 export function NewProductHero() {
@@ -16,11 +16,14 @@ export function NewProductHero() {
         <div className="relative overflow-hidden rounded-3xl border bg-gradient-to-b from-primary/10 via-primary/5 to-background px-4 pt-10 pb-0 text-center shadow-sm sm:px-6 md:px-10 md:pt-12">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[520px] bg-primary/10 rounded-full blur-3xl -z-10" />
 
+          <div className="mx-auto mb-5 inline-flex items-center rounded-full border border-primary/20 bg-primary/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-primary">
+            Build for the agentic economy
+          </div>
           <h1 className="mx-auto max-w-5xl text-4xl font-display font-bold tracking-tight leading-[1.08] sm:text-5xl lg:text-[3.5rem]">
-            Customer support that gets smarter with every conversation.
+            Turn your knowledge into an advantage for the age of AI assistants.
           </h1>
           <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Bring chat, email, voice, help desk, and customer knowledge together in one intelligent platform that resolves issues and identifies opportunities.
+            We help companies create Knowledge Agents and Agentic Commerce systems that serve customers today—and make their products, expertise, and actions ready for personal AI and shopping assistants.
           </p>
 
           <div className="mx-auto mt-7 grid max-w-5xl grid-cols-1 gap-3 sm:grid-cols-3">
@@ -41,14 +44,14 @@ export function NewProductHero() {
           </div>
 
           <div className="mt-7 flex justify-center">
-            <Link href={SIGNUP_URL} className="w-full sm:w-auto">
+            <Link href={SCHEDULE_URL} className="w-full sm:w-auto">
               <Button size="lg" className="h-12 w-full rounded-full px-8 text-base shadow-lg shadow-primary/20 sm:w-auto">
-                Get Started <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+                Book Discovery Call <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
               </Button>
             </Link>
           </div>
           <p className="mt-3 text-xs text-muted-foreground sm:text-sm">
-            <span className="font-semibold text-foreground">Launch special:</span> free human onboarding included (a $750 value). No credit card required.
+            A focused conversation about where AI assistants can create the most value in your customer journey.
           </p>
 
           <div className="mt-7">

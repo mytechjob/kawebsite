@@ -7,6 +7,7 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
     title: "AI-Native Platform",
     links: [
       { label: "Overview", href: "/" },
+      { label: "Agentic Commerce", href: "/#agentic-commerce" },
       { label: "Platform", href: "/platform" },
       { label: "Revenue Intelligence", href: "/revenue-intelligence" },
       { label: "Features", href: "/features" },
@@ -59,7 +60,7 @@ export function Footer() {
             <Link href="/" className="flex items-center gap-2 font-display font-bold text-xl mb-4">
               <img src="/logo-trans.webp" alt="Knowledge Agents logo" className="h-16 sm:h-20 w-auto" />            </Link>
             <p className="text-sm text-muted-foreground mb-4 max-w-xs">
-              The no-code platform to build AI agents that answer customer questions and take real action — trained on your content, live in minutes.
+              Build Knowledge Agents and Agentic Commerce systems that make your business ready for personal AI and shopping assistants.
             </p>
             <div className="flex gap-4">
               <a href={SITE.social.twitter} aria-label="Twitter" className="text-muted-foreground hover:text-primary">

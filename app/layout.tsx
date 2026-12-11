@@ -154,30 +154,34 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="kb-chat-widget-loader" strategy="afterInteractive">
           {`
             (function() {
-              const projectId = "4665bc74-a30f-4fb6-996f-09177ad84287";
-              const apiUrl = "https://app.knowledgeagents.com/api/widget/" + projectId + "/chat";
-              const avatarUrl = "https://app.knowledgeagents.com/avatars/avatar_05.png";
+              const projectId = "dbc6ea39-7d2c-4ff6-88e6-f80a5aa4d603";
+              const apiUrl = "https://kagents.net/api/widget/dbc6ea39-7d2c-4ff6-88e6-f80a5aa4d603/chat";
 
               const script = document.createElement('script');
-              script.src = "https://app.knowledgeagents.com/widget.js";
+              script.src = "https://kagents.net/widget.js";
               script.async = true;
               script.onload = function() {
                 if (window.KBChatWidget) {
                   window.KBChatWidget.init({
-                   projectId: projectId,
-                   apiUrl: apiUrl,
-                   securityMode: "simple",
-                   position: "bottom-right",
-                   style: "bubble",
-                   widgetSize: "large",
-                   primaryColor: "#7C3AED",
-                   accentColor: "#7C3AED",
-                   welcomeMessage: "Hello! How can I help you today?",
-                   bubbleIcon: "avatar",
-                   bubbleLogoUrl: "/avatars/avatar_05.png",
-                   bubbleSize: "xl",
-                   teaserEnabled: true,
-                   teaserText: "Have a question? Ask me anything!"
+                    projectId: projectId,
+                    apiUrl: apiUrl,
+                    securityMode: "simple",
+                    position: "bottom-right",
+                    style: "bubble",
+                    primaryColor: "#7C3AED",
+                    accentColor: "#7C3AED",
+                    welcomeMessage: "Hello! How can I help you today?",
+                    barPlaceholder: "Welcome. Tell me what matters to you, and I'll help you find answers.",
+                    barSuggestions: ["what can you help me with?","how can I get started"],
+                    agentName: "",
+                    agentTitle: "AI Support Agent",
+                    bubbleIcon: "avatar",
+                    bubbleLogoUrl: "/avatars/avatar_05.png",
+                    bubbleSize: "large",
+                    widgetSize: "large",
+                    teaserEnabled: false,
+                    teaserText: "Have a question? Ask me anything!",
+                    poweredByEnabled: true
                   });
                 }
               };
